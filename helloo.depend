@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1785438364 source:c:\users\user\onedrive\documents\helloo\main.c
+	<stdio.h>
+	<windows.h>
+	<time.h>
+	<unistd.h>
+	<conio.h>
+
